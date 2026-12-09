@@ -1,0 +1,14 @@
+{
+  "enabledPlugins": {
+    "mizaniya-core@mizaniya": true
+  },
+  "extraKnownMarketplaces": {
+    "mizaniya": {
+      "source": {
+        "source": "github",
+        "repo": "MizaniyaPay/Claude-Config"
+      },
+      "autoUpdate": true
+    }
+  }
+}
